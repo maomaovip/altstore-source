@@ -12,7 +12,17 @@
       "subtitle": "手机 / 平板 / 电脑 / 电视多端影视应用",
       "localizedDescription": "Flutter 多端独立影视应用。IPA 为未签名包，需通过 SideStore / LiveContainer 签名后安装。",
       "category": "entertainment",
-      "versions": []
+      "versions": [
+        {
+          "version": "2.0.4",
+          "buildVersion": "116",
+          "date": "2026-11-27",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4+116-ios-unsigned.ipa",
+          "size": 34334761,
+          "minOSVersion": "15.1",
+          "localizedDescription": "2.0.4+116：优化有声书详情与音频播放布局；新增鼠标后退侧键返回；启动时检查站源更新；模块仓库新增 jsDelivr 与 GitHub 镜像；iOS 支持系统画中画，默认启用 VideoToolbox 硬解直通；修复 iOS 锁屏后换集失败等问题。"
+        }
+      ]
     }
   ],
   "news": []
