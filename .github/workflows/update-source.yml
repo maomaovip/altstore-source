@@ -1,0 +1,37 @@
+name: Update AltStore Source
+
+# 每 6 小时同步一次上游最新 Release；也可在页面上手动 Run workflow
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate source.json
+        run: python3 scripts/update_source.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add source.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync guoapp source to latest release"
+            git push
+          else
+            echo "无新版本，跳过提交。"
+          fi
