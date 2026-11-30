@@ -17,10 +17,10 @@
           "version": "2.0.4",
           "buildVersion": "116",
           "date": "2026-11-27",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4+116-ios-unsigned.ipa",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-ios-unsigned.ipa",
           "size": 34334761,
           "minOSVersion": "15.1",
-          "localizedDescription": "2.0.4+116：优化有声书详情与音频播放布局；新增鼠标后退侧键返回；启动时检查站源更新；模块仓库新增 jsDelivr 与 GitHub 镜像；iOS 支持系统画中画，默认启用 VideoToolbox 硬解直通；修复 iOS 锁屏后换集失败等问题。"
+          "localizedDescription": "更新内容：\n优化桌面端和平板的有声书详情页与音频播放页布局，支持左右独立滚动、分段选择、常驻选集栏、就近浮层和音量条（219）。\n优化桌面端 Esc 键返回，并新增鼠标后退侧键返回（196）。\n启动时检查已安装站源的新版本，可选择更新、稍后或此版本不再提醒（230）。\n模块仓库新增多组 jsDelivr 与 GitHub 镜像源，提升直连拉取与安装成功率。\nAndroid 手机播放页新增「返回主页」按钮，竖屏和横屏均可一键返回，免去逐层后退（242）。\niPhone 和 iPad 支持系统画中画，进入系统小窗后隐藏页内播放器画面，可在播放器手动打开或在设置 › 播放 开启「离开应用时自动小窗」（238、243）。\niOS 默认启用 VideoToolbox 原始帧硬解直通播放，可在设置 › 播放 切换解码方式（243）。\n修复 iOS 暂停后锁屏一段时间，回到 App 换集或重试失败（24…"
         }
       ]
     }
