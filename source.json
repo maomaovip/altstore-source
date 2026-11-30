@@ -1,0 +1,19 @@
+{
+  "name": "小果影视",
+  "subtitle": "Flutter 多端影视应用 · 自动更新源",
+  "description": "由 GitHub Action 自动同步上游最新 Release 的未签名 IPA。源仅做版本发现与下载，安装时仍需自行签名。",
+  "identifier": "source.com.yingshib.xg",
+  "website": "https://github.com/Xanerix/guoapp",
+  "apps": [
+    {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "手机 / 平板 / 电脑 / 电视多端影视应用",
+      "localizedDescription": "Flutter 多端独立影视应用。IPA 为未签名包，需通过 SideStore / LiveContainer 签名后安装。",
+      "category": "entertainment",
+      "versions": []
+    }
+  ],
+  "news": []
+}
