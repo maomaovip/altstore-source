@@ -14,6 +14,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.6",
+          "buildVersion": "118",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "size": 49682434,
+          "minOSVersion": "15.1",
+          "localizedDescription": "更新内容：\n修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（292）。\nAndroid 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（291，iOS 为开发快照，需在 iOS 实机验证）。\n修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（291）。\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\nAndroid：\n-arm64-v8a.apk：适用于较新的安卓设备\n-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐…"
+        },
+        {
           "version": "2.0.5",
           "buildVersion": "117",
           "date": "2026-11-30",
